@@ -17,3 +17,14 @@ p {
     color: #555555; /* Gray color */
     line-height: 1.6;
 }
+
+/* plynulé skrolování*/
+html {scroll-behavior: smooth;
+
+}
+
+section {padding-top: 50px ;
+         border-top: 1px solid #ccc;
+
+
+}
