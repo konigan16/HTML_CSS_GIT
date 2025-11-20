@@ -2,8 +2,15 @@
 body {
     font-family: Arial, sans-serif;
     margin: 40px;
-    background-color: #f4f4f4;
+    background-color: #f9f9f9;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    color: #333;
 }
+
+
 
 /* Style for the H1 heading */
 h1 {
@@ -19,17 +26,36 @@ p {
 }
 
 /* plynulé skrolování*/
-html {scroll-behavior: smooth;
-
+html {
+    scroll-behavior: smooth;
 }
 
-section {padding-top: 50px ;
-         border-top: 1px solid #ccc;
-
-
+/* styl sekce*/
+section {
+    padding-top: 50px ;
+    border-top: 1px solid #ccc;
 }
 
-h2 {color: #333366;
-
-
+/* barva nadpisu*/
+h2 {
+    color: #333366;
 }
+
+/* upravene menu*/
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0066cc;
+    font-weight: bold;
+}
+
+nav a:hover {
+     text-decoration: underline;
+}
+
