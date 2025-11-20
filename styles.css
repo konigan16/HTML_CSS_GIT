@@ -1,15 +1,24 @@
 /* Apply a style to the entire body */
 body {
     font-family: Arial, sans-serif;
-    margin: 40px;
-    background-color: #f4f4f4;
+    margin: 0 auto;
+    background: linear-gradient(to border-bottom) #eaf6ff, #ffffff;
+    line-height: 1.7;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px 30px;
+    color: #24445c;
 }
+
+
 
 /* Style for the H1 heading */
 h1 {
-    color: #333366; /* Dark blue color */
-    border-bottom: 2px solid #333366;
-    padding-bottom: 10px;
+    text-align: center;
+    color: #1f3a52; 
+    font-size: 2.4rem;
+    margin-bottom: 25px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
 }
 
 /* Style for the paragraph */
@@ -17,3 +26,63 @@ p {
     color: #555555; /* Gray color */
     line-height: 1.6;
 }
+
+/* plynulé skrolování*/
+html {
+    scroll-behavior: smooth;
+}
+
+/* styl sekce*/
+section {
+    margin-top: 45px;
+    padding: 25px ;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 12 px;
+    box-shadow: 0 4px 15 px rgba(0, 60, 100, 0.15);
+    border-left: 6px solid #8cc7ff;
+}
+
+/* barva nadpisu*/
+h2 {
+    color: #333366;
+}
+
+/* upravene menu*/
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px auto;
+    display: flex;
+    justify-content:center ;
+    gap: 30px;
+    position: relative;
+
+}
+
+nav ul::before,
+nav ul::after {
+    content: "❄️ ❄️";
+    position: absolute;
+    top: -15px;
+    font-size: 1.2rem;
+    color: #78b6e8;
+}
+
+nav ul::before {
+    left: 180px;
+}
+
+nav ul::after {
+    right: 180px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0066cc;
+    font-weight: bold;
+}
+
+nav a:hover {
+     text-decoration: underline;
+}
+
